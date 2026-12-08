@@ -1,5 +1,5 @@
 const CONFIG = {
-  examPeriod: "Midterm 2",
+  examPeriod: "Final Exam",
   cohortCsv: "cohort.csv",
   requiredPreferredCount: 3,
 
